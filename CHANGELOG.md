@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.1 (2026-12-06)
+
+### Security and Dependencies
+
+* Update Requests to 2.34.2 and refresh development and documentation dependencies.
+* Remove the unused Twine development dependency.
+
+### Python Version Support
+
+* Drop end-of-life Python 3.10 and add Python 3.15 support.
+
 ## 2.0.0 (2026-04-05)
 
 Complete redesign of the package API.  All v1.x classes have been removed and
