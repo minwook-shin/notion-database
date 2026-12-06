@@ -1,6 +1,17 @@
 # Changelog
 
-## 1.4.1 (2026-12-06)
+## 1.4.2 (2026-12-06)
+
+### Security and Dependencies
+
+* Update Requests to 2.34.2 and remove the obsolete `urllib3<2.0` restriction.
+* Refresh development dependencies and remove the unused Twine dependency.
+
+### Python Version Support
+
+* Drop end-of-life Python 3.10 and add Python 3.15 support.
+
+## 1.4.1 (2026-04-05)
 
 ### Bug Fixes
 
@@ -23,15 +34,6 @@
 * Fix PEP 8 spacing in `Database`: `page_size:int =100` → `page_size: int = 100`,
   `title:str` → `title: str`
 * Add missing `: str` type annotation to `Page.__init__` `integrations_token` parameter
-
-### Security and Dependencies
-
-* Update Requests to 2.34.2 and remove the obsolete `urllib3<2.0` restriction.
-* Refresh development dependencies and remove the unused Twine dependency.
-
-### Python Version Support
-
-* Drop end-of-life Python 3.10 and add Python 3.15 support.
 
 ## 1.4.0 (2026-04-04)
 
